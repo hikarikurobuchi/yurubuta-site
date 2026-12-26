@@ -1,0 +1,912 @@
+{
+    "nichijo": [
+        {
+            "title": "",
+            "date": "",
+            "url": "",
+            "img": "img/note/nichijo-01.jpg",
+            "w": 390,
+            "h": 2048,
+            "n": 1,
+            "th": "img/note/th/nichijo-01.jpg"
+        },
+        {
+            "title": "",
+            "date": "",
+            "url": "",
+            "img": "img/note/nichijo-02.jpg",
+            "w": 704,
+            "h": 2048,
+            "n": 2,
+            "th": "img/note/th/nichijo-02.jpg"
+        },
+        {
+            "title": "",
+            "date": "",
+            "url": "",
+            "img": "img/note/nichijo-03.jpg",
+            "w": 592,
+            "h": 2048,
+            "n": 3,
+            "th": "img/note/th/nichijo-03.jpg"
+        },
+        {
+            "title": "",
+            "date": "",
+            "url": "",
+            "img": "img/note/nichijo-04.jpg",
+            "w": 614,
+            "h": 2048,
+            "n": 4,
+            "th": "img/note/th/nichijo-04.jpg"
+        },
+        {
+            "title": "だまされやすいブタ",
+            "date": "2026-02-25",
+            "url": "https://note.com/monouchi/n/n72d58b271e8a",
+            "img": "img/note/nichijo-05.jpg",
+            "w": 992,
+            "h": 2048,
+            "n": 5,
+            "th": "img/note/th/nichijo-n72d58b271e8a.jpg"
+        },
+        {
+            "title": "",
+            "date": "",
+            "url": "",
+            "img": "img/note/nichijo-06-site.jpg",
+            "w": 546,
+            "h": 2048,
+            "n": 6,
+            "th": "img/note/th/nichijo-06.jpg"
+        },
+        {
+            "title": "あっち行け、確定申告！",
+            "date": "2026-02-18",
+            "url": "https://note.com/monouchi/n/n8a89f94f953f",
+            "img": "img/note/nichijo-06.png",
+            "w": 1200,
+            "h": 9880,
+            "n": 6.5,
+            "th": "img/note/th/nichijo-06b.jpg",
+            "th_note": "img/note/th/nichijo-n8a89f94f953f.jpg"
+        },
+        {
+            "title": "解せぬ……",
+            "date": "2026-03-04",
+            "url": "https://note.com/monouchi/n/ne6de3c8d598e",
+            "img": "img/note/nichijo-07.jpg",
+            "w": 1216,
+            "h": 2048,
+            "n": 7,
+            "th": "img/note/th/nichijo-ne6de3c8d598e.jpg"
+        },
+        {
+            "title": "いつも考えている",
+            "date": "2026-03-11",
+            "url": "https://note.com/monouchi/n/nced77bcd08d3",
+            "img": "img/note/nichijo-08.jpg",
+            "w": 508,
+            "h": 2048,
+            "n": 8,
+            "th": "img/note/th/nichijo-nced77bcd08d3.jpg"
+        },
+        {
+            "title": "AI上司へのゴマすり",
+            "date": "2026-03-18",
+            "url": "https://note.com/monouchi/n/n9ac2200120d4",
+            "img": "img/note/nichijo-09.jpg",
+            "w": 616,
+            "h": 2048,
+            "n": 9,
+            "th": "img/note/th/nichijo-n9ac2200120d4.jpg"
+        },
+        {
+            "title": "宅配便のタイミング",
+            "date": "2026-03-25",
+            "url": "https://note.com/monouchi/n/n8a7a3311697b",
+            "img": "img/note/nichijo-10.jpg",
+            "w": 435,
+            "h": 1746,
+            "n": 10,
+            "th": "img/note/th/nichijo-n8a7a3311697b.jpg"
+        },
+        {
+            "title": "カレー売りのウサギ",
+            "date": "2026-04-07",
+            "url": "https://note.com/monouchi/n/n07ca6a426e67",
+            "img": "img/note/nichijo-11.jpg",
+            "w": 516,
+            "h": 2048,
+            "n": 11,
+            "th": "img/note/th/nichijo-n07ca6a426e67.jpg"
+        },
+        {
+            "title": "叱られた日、土手で落ち込んでいたら",
+            "date": "2026-04-15",
+            "url": "https://note.com/monouchi/n/nf484ebe81466",
+            "img": "img/note/nichijo-12.jpg",
+            "w": 490,
+            "h": 2048,
+            "n": 12,
+            "th": "img/note/th/nichijo-nf484ebe81466.jpg"
+        },
+        {
+            "title": "マンションと沈黙",
+            "date": "2026-04-22",
+            "url": "https://note.com/monouchi/n/nd5ef7ebd7a55",
+            "img": "img/note/nichijo-13.jpg",
+            "w": 490,
+            "h": 2048,
+            "n": 13,
+            "th": "img/note/th/nichijo-nd5ef7ebd7a55.jpg"
+        },
+        {
+            "title": "カネに色は付いてない",
+            "date": "2026-04-29",
+            "url": "https://note.com/monouchi/n/n644e45ed7991",
+            "img": "img/note/nichijo-14.png",
+            "w": 624,
+            "h": 2048,
+            "n": 14,
+            "th": "img/note/th/nichijo-n644e45ed7991.jpg"
+        },
+        {
+            "title": "このマンガ　ピンと来たら　あの県民",
+            "date": "2026-05-06",
+            "url": "https://note.com/monouchi/n/n8faa571e173a",
+            "img": "img/note/nichijo-15.jpg",
+            "w": 546,
+            "h": 2048,
+            "n": 15,
+            "th": "img/note/th/nichijo-n8faa571e173a.jpg"
+        },
+        {
+            "title": "わずかに、浮いた！",
+            "date": "2026-05-13",
+            "url": "https://note.com/monouchi/n/ne7bd40b4ef49",
+            "img": "img/note/nichijo-16.jpg",
+            "w": 492,
+            "h": 2048,
+            "n": 16,
+            "th": "img/note/th/nichijo-ne7bd40b4ef49.jpg"
+        },
+        {
+            "title": "埋まった〜っ",
+            "date": "2026-05-20",
+            "url": "https://note.com/monouchi/n/n6c1b276044c8",
+            "img": "img/note/nichijo-17.jpg",
+            "w": 546,
+            "h": 2048,
+            "n": 17,
+            "th": "img/note/th/nichijo-n6c1b276044c8.jpg"
+        },
+        {
+            "title": "ハイテク刑事！",
+            "date": "2026-05-27",
+            "url": "https://note.com/monouchi/n/nf0052571cf8c",
+            "img": "img/note/nichijo-18.jpg",
+            "w": 484,
+            "h": 2048,
+            "n": 18,
+            "th": "img/note/th/nichijo-nf0052571cf8c.jpg"
+        },
+        {
+            "title": "続・ハイテク刑事！",
+            "date": "2026-06-03",
+            "url": "https://note.com/monouchi/n/na8e3669b1f62",
+            "img": "img/note/nichijo-19.jpg",
+            "w": 468,
+            "h": 2048,
+            "n": 19,
+            "th": "img/note/th/nichijo-na8e3669b1f62.jpg"
+        },
+        {
+            "title": "宇宙タクシー",
+            "date": "2026-06-10",
+            "url": "https://note.com/monouchi/n/nd9038aa500cb",
+            "img": "img/note/nichijo-20.jpg",
+            "w": 546,
+            "h": 2048,
+            "n": 20,
+            "th": "img/note/th/nichijo-nd9038aa500cb.jpg"
+        },
+        {
+            "title": "もてなし音頭",
+            "date": "2026-06-17",
+            "url": "https://note.com/monouchi/n/nea9215b5a388",
+            "img": "img/note/nichijo-21.jpg",
+            "w": 378,
+            "h": 2048,
+            "n": 21,
+            "th": "img/note/th/nichijo-nea9215b5a388.jpg"
+        },
+        {
+            "title": "ここでCMです",
+            "date": "2026-06-24",
+            "url": "https://note.com/monouchi/n/nc2a1146f3d75",
+            "img": "img/note/nichijo-22.jpg",
+            "w": 437,
+            "h": 2048,
+            "n": 22,
+            "th": "img/note/th/nichijo-nc2a1146f3d75.jpg"
+        },
+        {
+            "title": "実録！　消臭剤にまつわる恐怖の物語",
+            "date": "2026-07-01",
+            "url": "https://note.com/monouchi/n/n7170cf844fb9",
+            "img": "img/note/nichijo-23.jpg",
+            "w": 546,
+            "h": 2048,
+            "n": 23,
+            "th": "img/note/th/nichijo-n7170cf844fb9.jpg"
+        },
+        {
+            "title": "非実録！　続・消臭剤にまつわる恐怖の物語",
+            "date": "2026-07-10",
+            "url": "https://note.com/monouchi/n/n912d17ddc118",
+            "img": "img/note/nichijo-24.jpg",
+            "w": 990,
+            "h": 2048,
+            "n": 24,
+            "th": "img/note/th/nichijo-n912d17ddc118.jpg"
+        },
+        {
+            "title": "どうした？",
+            "date": "2026-07-15",
+            "url": "https://note.com/monouchi/n/n0e2be772ca28",
+            "img": "img/note/nichijo-25.jpg",
+            "w": 546,
+            "h": 2048,
+            "n": 25,
+            "th": "img/note/th/nichijo-n0e2be772ca28.jpg"
+        },
+        {
+            "title": "歌詞をトバした演歌歌手",
+            "date": "2026-07-22",
+            "url": "https://note.com/monouchi/n/n10860da92e4f",
+            "img": "img/note/nichijo-26.jpg",
+            "w": 683,
+            "h": 2048,
+            "n": 26,
+            "th": "img/note/th/nichijo-n10860da92e4f.jpg"
+        },
+        {
+            "title": "キャッシュレスとは",
+            "date": "2026-07-29",
+            "url": "https://note.com/monouchi/n/n5c0d1c939ffd",
+            "img": "img/note/nichijo-27.jpg",
+            "w": 380,
+            "h": 2048,
+            "n": 27,
+            "th": "img/note/th/nichijo-n5c0d1c939ffd.jpg"
+        },
+        {
+            "title": "続・宇宙タクシー",
+            "date": "2026-08-05",
+            "url": "https://note.com/monouchi/n/n7ea7cd519277",
+            "img": "img/note/nichijo-28.png",
+            "w": 960,
+            "h": 3600,
+            "n": 28,
+            "th": "img/note/th/nichijo-n7ea7cd519277.jpg"
+        },
+        {
+            "title": "タイムマシンを買って、君もタイムトラベラーになろう！",
+            "date": "2026-08-12",
+            "url": "https://note.com/monouchi/n/n26b3f698fee9",
+            "img": "img/note/nichijo-29.png",
+            "w": 960,
+            "h": 4500,
+            "n": 29,
+            "th": "img/note/th/nichijo-n26b3f698fee9.jpg"
+        }
+    ],
+    "hakase": [
+        {
+            "title": "",
+            "date": "2026-04-01",
+            "url": "https://note.com/monouchi/n/n63d63d0f1087",
+            "img": "img/note/hakase-01.png",
+            "w": 1600,
+            "h": 1864,
+            "n": 1,
+            "th": "img/note/th/hakase-n63d63d0f1087.jpg"
+        },
+        {
+            "title": "",
+            "date": "2026-08-19",
+            "url": "https://note.com/monouchi/n/ne10c3200f9df",
+            "img": "img/note/hakase-02.png",
+            "w": 747,
+            "h": 1600,
+            "n": 2,
+            "th": "img/note/th/hakase-ne10c3200f9df.jpg"
+        },
+        {
+            "title": "",
+            "date": "2026-09-02",
+            "url": "https://note.com/monouchi/n/nfb38c42e7855",
+            "img": "img/note/hakase-03.png",
+            "w": 512,
+            "h": 1600,
+            "n": 3,
+            "th": "img/note/th/hakase-nfb38c42e7855.jpg"
+        },
+        {
+            "title": "",
+            "date": "2026-09-09",
+            "url": "https://note.com/monouchi/n/n9be74284e58e",
+            "img": "img/note/hakase-04.png",
+            "w": 800,
+            "h": 3120,
+            "n": 4,
+            "th": "img/note/th/hakase-n9be74284e58e.jpg"
+        },
+        {
+            "title": "",
+            "date": "2026-09-16",
+            "url": "https://note.com/monouchi/n/n89724d503da6",
+            "img": "img/note/hakase-05.png",
+            "w": 1200,
+            "h": 3900,
+            "n": 5,
+            "th": "img/note/th/hakase-n89724d503da6.jpg"
+        },
+        {
+            "title": "",
+            "date": "2026-09-23",
+            "url": "https://note.com/monouchi/n/ne9b49f494542",
+            "img": "img/note/hakase-06.png",
+            "w": 1200,
+            "h": 5400,
+            "n": 6,
+            "th": "img/note/th/hakase-ne9b49f494542.jpg"
+        },
+        {
+            "title": "",
+            "date": "2026-09-30",
+            "url": "https://note.com/monouchi/n/na0b9cb4543bd",
+            "img": "img/note/hakase-07.png",
+            "w": 1200,
+            "h": 3400,
+            "n": 7,
+            "th": "img/note/th/hakase-na0b9cb4543bd.jpg"
+        },
+        {
+            "title": "",
+            "date": "2026-10-07",
+            "url": "https://note.com/monouchi/n/ncb48261997ed",
+            "img": "img/note/hakase-08.png",
+            "w": 1200,
+            "h": 4500,
+            "n": 8,
+            "th": "img/note/th/hakase-ncb48261997ed.jpg"
+        },
+        {
+            "title": "",
+            "date": "2026-10-14",
+            "url": "https://note.com/monouchi/n/nf4850626d864",
+            "img": "img/note/hakase-09.png",
+            "w": 1200,
+            "h": 3825,
+            "n": 9,
+            "th": "img/note/th/hakase-nf4850626d864.jpg"
+        },
+        {
+            "title": "",
+            "date": "2026-10-21",
+            "url": "https://note.com/monouchi/n/n1eb1619fa170",
+            "img": "img/note/hakase-10.png",
+            "w": 1200,
+            "h": 3886,
+            "n": 10,
+            "th": "img/note/th/hakase-n1eb1619fa170.jpg"
+        },
+        {
+            "title": "",
+            "date": "2026-10-28",
+            "url": "https://note.com/monouchi/n/n242bbf932c29",
+            "img": "img/note/hakase-11.png",
+            "w": 1200,
+            "h": 4900,
+            "n": 11,
+            "th": "img/note/th/hakase-n242bbf932c29.jpg"
+        },
+        {
+            "title": "",
+            "date": "2026-11-04",
+            "url": "https://note.com/monouchi/n/nd5496a4fe008",
+            "img": "img/note/hakase-12.png",
+            "w": 1200,
+            "h": 5700,
+            "n": 12,
+            "th": "img/note/th/hakase-nd5496a4fe008.jpg"
+        },
+        {
+            "title": "",
+            "date": "2026-11-11",
+            "url": "https://note.com/monouchi/n/nc3ff295ecc64",
+            "img": "img/note/hakase-13.png",
+            "w": 1200,
+            "h": 6000,
+            "n": 13,
+            "th": "img/note/th/hakase-nc3ff295ecc64.jpg"
+        },
+        {
+            "title": "",
+            "date": "2026-11-18",
+            "url": "https://note.com/monouchi/n/n9a7183668771",
+            "img": "img/note/hakase-14.png",
+            "w": 1200,
+            "h": 4768,
+            "n": 14,
+            "th": "img/note/th/hakase-n9a7183668771.jpg"
+        },
+        {
+            "title": "",
+            "date": "2026-11-25",
+            "url": "https://note.com/monouchi/n/nb4ce555ea4bd",
+            "img": "img/note/hakase-15.png",
+            "w": 1200,
+            "h": 6300,
+            "n": 15,
+            "th": "img/note/th/hakase-nb4ce555ea4bd.jpg"
+        }
+    ],
+    "essay": [
+        {
+            "title": "イルミネーションが上手く撮れないのは、カメラじゃなくて僕に原因があった",
+            "date": "2026-12-18",
+            "url": "https://note.com/monouchi/n/n6fba47ba4a33",
+            "img": "img/note/essay-n6fba47ba4a33.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "休日、とあるショッピングセンターに行くと、通路の天井いっぱいに赤・青・緑のカラフルな光がちりばめられていました。 ぼんやりとした光の洪水が、とても綺麗なのです。"
+        },
+        {
+            "title": "マンホールの蓋が欲しい",
+            "date": "2026-12-11",
+            "url": "https://note.com/monouchi/n/n28a3f83d8c40",
+            "img": "img/note/essay-n28a3f83d8c40.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "東京駅の地下道に、ミニカーのショウケースがあります。 両手を広げた大人が３～４人並んだくらいのガラス張りのスペース。 そこに、現在の自動車から過去の名車まで、さまざまなミニカーが並んでいます。"
+        },
+        {
+            "title": "切り身派の僕と、給食のクリスマスケーキ",
+            "date": "2026-12-04",
+            "url": "https://note.com/monouchi/n/n165d133bfc93",
+            "img": "img/note/essay-n165d133bfc93.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "ケーキは〈切り身〉で買います。 切り身はカットしたケーキのことで、我が家での言い回し。 なんだか生臭そうですが、面白いからヨシなのです。"
+        },
+        {
+            "title": "他人には役に立たないレシピの話",
+            "date": "2026-11-28",
+            "url": "https://note.com/monouchi/n/nd1215d2b20f0",
+            "img": "img/note/essay-nd1215d2b20f0.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "近所の学校から、子どもたちの歌声が聞こえてきます。  ちかごろの合唱コンクールは、アンジェラ・アキさんの「手紙　～拝啓　十五の君へ～」が定番だとか。 良い曲です。 思春期の子どもたちに歌ってもらいたい、と素直に思います。"
+        },
+        {
+            "title": "エスカライダー",
+            "date": "2026-11-13",
+            "url": "https://note.com/monouchi/n/nc3c22ee33fe7",
+            "img": "img/note/essay-nc3c22ee33fe7.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "羽田だったか成田だったか忘れましたが、空港のエスカレーターで、あたふたしている人を見かけたことがあります。 外国人の若い女性で、見た感じ20歳そこそこくらいでしょうか。 大きなトランクを傍らに引きずりながら、下りエスカレーターの乗り口付近でなにやら挙動不審な感じなのです。"
+        },
+        {
+            "title": "おばあちゃんの包装紙",
+            "date": "2026-10-30",
+            "url": "https://note.com/monouchi/n/na074130b611c",
+            "img": "img/note/essay-na074130b611c.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "だいぶ前に亡くなってしまいましたが、僕のおばあちゃんは包装紙を保管していました。  お店のロゴが印刷してあって、お歳暮の石けんとか、箱に入ったお煎餅とかを包んでいた大きめの紙—— 取っておいてどうするのかというと、何かの折に使うんだと思いますが……何かの折って？"
+        },
+        {
+            "title": "非実力派を愛でる余裕",
+            "date": "2026-10-16",
+            "url": "https://note.com/monouchi/n/n8b7e2669c1a7",
+            "img": "img/note/essay-n8b7e2669c1a7.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "森高千里さんの『遠い昔』という歌が好きです。 子どもの頃に引っ越してしまった思い出の地を懐かしむ――という歌詞で、聴いていると海の見える小さな団地の様子がまぶたに浮かんでくるようです。"
+        },
+        {
+            "title": "自動日記",
+            "date": "2026-10-09",
+            "url": "https://note.com/monouchi/n/n36ea8ee95c7e",
+            "img": "img/note/essay-n36ea8ee95c7e.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "日記って、読み返すと面白いんですね。 自分の感性で書くから、当たり前なんですけど。 僕はとくに忘れっぽい質ですから、過去にどんなことを書いたかなんてすぐに忘れちゃう。 だからよけいに、自分の日記を楽しめるんだと思います。"
+        },
+        {
+            "title": "エキチカの価値がわからなかった",
+            "date": "2026-10-02",
+            "url": "https://note.com/monouchi/n/n08606e04f581",
+            "img": "img/note/essay-n08606e04f581.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "30代になるまで、エキチカ（駅近）の価値がわからぬまま生きてきました。 不動産を探すときなど、最寄り駅からの距離を重視する人は多いと思います。"
+        },
+        {
+            "title": "同じコートが5着ある",
+            "date": "2026-09-25",
+            "url": "https://note.com/monouchi/n/nb2d3bf673011",
+            "img": "img/note/essay-nb2d3bf673011.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "『踊る大捜査線』がスクリーンに帰ってくるそうです。 同作品では、織田裕二さん演じるところの青島俊作が着ているミリタリー系のコートが、彼のアイコンとなっています。"
+        },
+        {
+            "title": "面白いラジオが要らないときもある",
+            "date": "2026-09-18",
+            "url": "https://note.com/monouchi/n/n08115ec80cff",
+            "img": "img/note/essay-n08115ec80cff.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "茨城県というのは、AMラジオ不毛地帯でした。  radikoなんて影も形もなかった時代——"
+        },
+        {
+            "title": "得意料理を聞かれて困った話",
+            "date": "2026-09-11",
+            "url": "https://note.com/monouchi/n/n3508b8fbb3aa",
+            "img": "img/note/essay-n3508b8fbb3aa.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "我が家において日々の食事を作るのは僕の担当なのですが、そういう話を他人にすると、高確率で訊かれる質問があります。それは、 「得意料理はなに？」"
+        },
+        {
+            "title": "Windowsよ、消す前にせめて一言あってもいいんじゃァないのかい?",
+            "date": "2026-09-04",
+            "url": "https://note.com/monouchi/n/n74fdb7ad82ac",
+            "img": "img/note/essay-n74fdb7ad82ac.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "Windows11のメモ帳で、書き上げたばかりの長文が消えました。 Geminiに泣きついてはみたものの、時すでに遅し。  データは電子の海へと溶け込んでしまいました……そこに棲む生き物が食べたら腹を壊すような駄文かもしれませんが、苦労して集めた大切な脳の絞り汁なんです。"
+        },
+        {
+            "title": "オタクっぽい人が早口で話すワケ",
+            "date": "2026-08-28",
+            "url": "https://note.com/monouchi/n/n36dd912fefbf",
+            "img": "img/note/essay-n36dd912fefbf.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "オタクなのかと問われると知識も見識も浅い人間ですが、さりとてオタクじゃないのか問われれば、それもまた違う気がします。 中二病に罹ってからずっと、病を引きずっているようなかんじといいますか。  そのむかし、珍しくテレビのチャンネル権を主張し、家族と一緒に『ふしぎの海のナディア』を初回から最終回まで毎週欠かさず観続けるという荒行を成し遂げた僕なのです。"
+        },
+        {
+            "title": "ちょっと待て——そのプラモデル、君にはまだ早い！",
+            "date": "2026-08-21",
+            "url": "https://note.com/monouchi/n/neb7ee3d01d65",
+            "img": "img/note/essay-neb7ee3d01d65.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "月の小遣いが500円の頃—— 百円玉を握りしめて、近所の〈銀河〉というおもちゃ屋によく通っていました。"
+        },
+        {
+            "title": "小説を読むとき、登場人物のイメージをアリモノで済ませがち",
+            "date": "2026-08-14",
+            "url": "https://note.com/monouchi/n/nd4e91dc95284",
+            "img": "img/note/essay-nd4e91dc95284.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "小説を読むときに、大抵の人は頭の中にビジュアルを思い浮かべると思います。 背景となる舞台があって、登場人物が現れます。 僕はじっくりと読むタイプではなく、流れ重視で読んでいきます。  ですから、脳内にイチからキャラのビジュアルを組み立てるのがもどかしいのです。"
+        },
+        {
+            "title": "給食の思い出｜なぞのデザート〈ハイハイマック〉",
+            "date": "2026-08-07",
+            "url": "https://note.com/monouchi/n/n7295288f96b8",
+            "img": "img/note/essay-n7295288f96b8.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "食い意地の張った子ども時代でした。 学校に行っても、給食の時間が待ち遠しくて仕方がありません。"
+        },
+        {
+            "title": "鳴くのが上手いウグイスって、少数派かも",
+            "date": "2026-07-31",
+            "url": "https://note.com/monouchi/n/n1b323ee41db2",
+            "img": "img/note/essay-n1b323ee41db2.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "都会から田舎へ越してきて思ったのは、鳥の声がうるさいってことです。 花鳥風月を愛でることもできぬ、無粋者が……"
+        },
+        {
+            "title": "こえだちゃん 素のおうち",
+            "date": "2026-07-24",
+            "url": "https://note.com/monouchi/n/nfadc69948fe0",
+            "img": "img/note/essay-nfadc69948fe0.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "急に思い出したんです。  こえだちゃん家にはエレベーターがあったな、と。 いちおう説明しておきますと、1977年にタカラ（現：タカラトミー）から発売された女の子向け玩具の話です。"
+        },
+        {
+            "title": "ナンバー２に憧れて",
+            "date": "2026-07-17",
+            "url": "https://note.com/monouchi/n/n8f0b6b8c3883",
+            "img": "img/note/essay-n8f0b6b8c3883.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "ルパン一味のうち、一番好きなキャラをあげるとしたら、僕はだんぜん次元大介なのです。 ここから古い作品の話になりますが、書いてる人間が古いのでご容赦を。"
+        },
+        {
+            "title": "鬼が奪った財宝に使い道がない問題",
+            "date": "2026-07-08",
+            "url": "https://note.com/monouchi/n/nf81a6b540391",
+            "img": "img/note/essay-nf81a6b540391.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "「——鬼ヶ島の鬼って、どうして人間から財宝を奪うんだろう？」 休日の昼下がり。 リビングのソファでくつろいでいる時に、妻が言い出しました。"
+        },
+        {
+            "title": "レンチンだって、立派な料理なんじゃないかって——あたしはそう思うんですよ",
+            "date": "2026-07-03",
+            "url": "https://note.com/monouchi/n/n8a62e147b2d9",
+            "img": "img/note/essay-n8a62e147b2d9.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "たとえば、餃子。 家で作る場合でも、グラデーションがあります。  【１】粉を練って皮から作る——完全に料理だと思います。 【２】市販の皮を買ってきて、餡は自分で作る——これも料理でしょう。"
+        },
+        {
+            "title": "時代劇の月代と、美少女イラストの髪型",
+            "date": "2026-06-26",
+            "url": "https://note.com/monouchi/n/n0c2b7ea40977",
+            "img": "img/note/essay-n0c2b7ea40977.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "〈時代劇専門チャンネル〉というのを、よく観ていた時期があります。 時代劇と言えば『水戸黄門』くらいしか観たことがなかった僕は、そこで一気に時代劇にハマりました。"
+        },
+        {
+            "title": "好物を先に食べるか、後に食べるか？",
+            "date": "2026-06-19",
+            "url": "https://note.com/monouchi/n/n8c657cb52467",
+            "img": "img/note/essay-n8c657cb52467.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "家での食事中、向かいに座った妻の様子を見ていると、美味しいところをいちばん最後に残していました。  ハムとチーズを乗せたトーストだったのですが、四方から食べていって、最後にひとくち残った中央部分をぱくりとやる。 理由を聞くと、「食事の最後を〈美味しい味〉で締めたい」とのこと。"
+        },
+        {
+            "title": "その打鍵感は、官能的ですらある",
+            "date": "2026-06-12",
+            "url": "https://note.com/monouchi/n/na99818dff720",
+            "img": "img/note/essay-na99818dff720.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "皆さんはnoteの記事を書くとき、体のどの部分で文章を考えていますか？ 「頭に決まってっぺ。脳みそ入ってんだからよぉ、あよ？」"
+        }
+    ],
+    "diary": [
+        {
+            "title": "【3行日記】下校のときの石蹴りあそび",
+            "date": "2026-12-22",
+            "url": "https://note.com/monouchi/n/n88732bda4858",
+            "img": "img/note/diary-n88732bda4858.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "おあつらえ向きの石なんて 道端にいくらでも落ちていたはずなのに"
+        },
+        {
+            "title": "【3行日記】自販機の使い方を忘れている",
+            "date": "2026-12-14",
+            "url": "https://note.com/monouchi/n/na258fff3fdc4",
+            "img": "img/note/diary-na258fff3fdc4.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "自動販売機のボタンを押しても反応がない ？？壊れてる？？"
+        },
+        {
+            "title": "【3行日記】本のしおりには",
+            "date": "2026-12-07",
+            "url": "https://note.com/monouchi/n/n4f8d69713df0",
+            "img": "img/note/diary-n4f8d69713df0.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "新刊案内のチラシがちょうどいい たまに、挟まってないことがあって困る"
+        },
+        {
+            "title": "【3行日記】幾度となく、同じ過ちをくり返してきた",
+            "date": "2026-11-30",
+            "url": "https://note.com/monouchi/n/n00268aa15ef7",
+            "img": "img/note/diary-n00268aa15ef7.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "ヒトはなぜ、 Amazonで同じモノを２つ注文してしまうのだろうか？"
+        },
+        {
+            "title": "【3行日記】マイクポップコーン（バターしょうゆ味）",
+            "date": "2026-11-23",
+            "url": "https://note.com/monouchi/n/n4eadcd0258fe",
+            "img": "img/note/diary-n4eadcd0258fe.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "青と白のしましまの袋。よく見かけるけど、スルーしてた。 そうは言っても、ポップコーンでしょ？"
+        },
+        {
+            "title": "【3行日記】節約とは？",
+            "date": "2026-11-16",
+            "url": "https://note.com/monouchi/n/n1c7e971c9fc8",
+            "img": "img/note/diary-n1c7e971c9fc8.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "ガソリン焚いて、わざわざ遠くのスーパーのセールへ向かう。 非効率？"
+        },
+        {
+            "title": "【3行日記】それは、想像上のミラーです",
+            "date": "2026-11-09",
+            "url": "https://note.com/monouchi/n/nf6abc640c8f8",
+            "img": "img/note/diary-nf6abc640c8f8.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "道を歩いているとき、 ルームミラーやサイドミラーに目をやってしまう。"
+        },
+        {
+            "title": "【3行日記】紹介されるのも痛し痒し",
+            "date": "2026-11-02",
+            "url": "https://note.com/monouchi/n/n7f240fc708f1",
+            "img": "img/note/diary-n7f240fc708f1.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "自分の好きな商品が、メディアで紹介される。 話題になって、売り切れ・入手困難に——正直、紹介して欲しくなかった。"
+        },
+        {
+            "title": "【3行日記】濡れた抜け毛",
+            "date": "2026-10-26",
+            "url": "https://note.com/monouchi/n/nc48a3048b745",
+            "img": "img/note/diary-nc48a3048b745.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "風呂場に落ちている抜け毛の濡れたやつ、 捨てようとつまみ上げると、手にくっついて離れない。"
+        },
+        {
+            "title": "【3行日記】一日がんばる！",
+            "date": "2026-10-19",
+            "url": "https://note.com/monouchi/n/nc078e3622690",
+            "img": "img/note/diary-nc078e3622690.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "一日がんばる！ 次の日、使い物にならなくなる！！"
+        },
+        {
+            "title": "【3行日記】うす平べったくなってる",
+            "date": "2026-10-12",
+            "url": "https://note.com/monouchi/n/ncd3c9ef8c329",
+            "img": "img/note/diary-ncd3c9ef8c329.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "ふと気づけば、街中の信号機がうす平べったくなってる。 歩行者用も車両用も。"
+        },
+        {
+            "title": "【3行日記】ロシア民謡『一週間』が、ユーモアじゃなくなってきた",
+            "date": "2026-10-05",
+            "url": "https://note.com/monouchi/n/naa44a6afee1f",
+            "img": "img/note/diary-naa44a6afee1f.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "月曜日にやる気を出して〜　火曜日に掃除の準備〜  １日に１ターン未満 テュリャ　テュリャ　テュリャ　テュ〜リャ〜　リャ〜"
+        },
+        {
+            "title": "【3行日記】おいしさの面影",
+            "date": "2026-09-28",
+            "url": "https://note.com/monouchi/n/n321f9c0446a0",
+            "img": "img/note/diary-n321f9c0446a0.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "安物の中に、高級品の面影を見ることがある。 たとえば、高くておいしいチーズを食べた経験があれば、安いチーズのなかにも隠れたおいしさを感じることができる。"
+        },
+        {
+            "title": "【3行日記】そういうトシってことか",
+            "date": "2026-09-21",
+            "url": "https://note.com/monouchi/n/n9f85726a5a19",
+            "img": "img/note/diary-n9f85726a5a19.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "人型のロボットが、コップとかをそ〜っと机に置く動画を見て、 （まだまだだな）などと思う。"
+        },
+        {
+            "title": "【3行日記】あなたはどこから？　私は肩から",
+            "date": "2026-09-14",
+            "url": "https://note.com/monouchi/n/n1f1445b54bf9",
+            "img": "img/note/diary-n1f1445b54bf9.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "さいきん、シャツの肩まわりがキツいなぁ……と感じたら、体重が２キロばかり増えているのです。 あわてて食べる量を減らすのですが——"
+        },
+        {
+            "title": "【3行日記】賞味期限に追われるように",
+            "date": "2026-09-07",
+            "url": "https://note.com/monouchi/n/n18e626f256d0",
+            "img": "img/note/diary-n18e626f256d0.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "冷蔵庫の中身をパズルのように組み合わせ、 正体不明の料理をデッチあげる。"
+        },
+        {
+            "title": "【3行日記】自販機ありがたい",
+            "date": "2026-08-31",
+            "url": "https://note.com/monouchi/n/nc068c3e718b7",
+            "img": "img/note/diary-nc068c3e718b7.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "ちょっと高いけど、自販機ありがたいなぁと思う。 手ぶらで出かけた先で、冷たい（温かい）飲み物がサクッと飲める。"
+        },
+        {
+            "title": "【3行日記】電子レンジに急かされる",
+            "date": "2026-08-24",
+            "url": "https://note.com/monouchi/n/n55c19a0cad0e",
+            "img": "img/note/diary-n55c19a0cad0e.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "ピピッ……「ハイハイ、いま行きますよ〜」 ピピッ、ピピッ……「わかってますって」"
+        },
+        {
+            "title": "【3行日記】トイレットペーパーの残りが",
+            "date": "2026-08-17",
+            "url": "https://note.com/monouchi/n/n9855d74db367",
+            "img": "img/note/diary-n9855d74db367.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "あと少しだから使い切っちゃおうと、長めにクルクルする。 いつまでたっても途切れない。"
+        },
+        {
+            "title": "【3行日記】臨時収入",
+            "date": "2026-08-10",
+            "url": "https://note.com/monouchi/n/n34af16f8b6de",
+            "img": "img/note/diary-n34af16f8b6de.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "オークションで一万円を入札して、競り負ける。 消えるはずだった一万円が戻ってきた！　さて、何を買おうか……"
+        },
+        {
+            "title": "【3行日記】歯医者の予約",
+            "date": "2026-08-03",
+            "url": "https://note.com/monouchi/n/n8b22007ba2ad",
+            "img": "img/note/diary-n8b22007ba2ad.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "嫌で嫌でたまらない気持ちをねじ伏せて、ついに予約の電話をかける 「本日は臨時休業のため……」と、録音のアナウンス"
+        },
+        {
+            "title": "【3行日記】イトーヨーカドーの〈ポッポ〉",
+            "date": "2026-07-27",
+            "url": "https://note.com/monouchi/n/n95fa74fba802",
+            "img": "img/note/diary-n95fa74fba802.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "ある日、はたと気づいた。 そうか、鳩だから〈ポッポ〉なんだ！"
+        },
+        {
+            "title": "【3行日記】分厚い財布",
+            "date": "2026-07-20",
+            "url": "https://note.com/monouchi/n/n5ce23597481d",
+            "img": "img/note/diary-n5ce23597481d.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "さいきん、妙に財布が分厚いなぁ……と思ってたら、 全部レシートだった。"
+        },
+        {
+            "title": "【3行日記】双子ってこんな感じ？",
+            "date": "2026-07-13",
+            "url": "https://note.com/monouchi/n/n301d4b337b28",
+            "img": "img/note/diary-n301d4b337b28.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "同じタイミング、同じワード、同じトーンで言葉を発する。 顔もだんだん似てくるし、"
+        },
+        {
+            "title": "【3行日記】台所のトロフィー",
+            "date": "2026-07-06",
+            "url": "https://note.com/monouchi/n/n092aaf7fdd42",
+            "img": "img/note/diary-n092aaf7fdd42.jpg",
+            "w": 640,
+            "h": 335,
+            "text": "長い時間をかけて使い切った、大きな赤いカレー粉の缶。まるでトロフィーのように、台所の棚の上に鎮座してる。 目に入るたびに、「やりきった」という誇らしさと満足感がこみ上げてくる。あたかもそれは——"
+        }
+    ],
+    "updated": "2026-12-26T07:27:23+09:00"
+}

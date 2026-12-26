@@ -1,6 +1,6 @@
 {
- "rev": 3,
- "commit": "bc97aabbbf9303211a0d4bd158fd0fe84a48920e",
+ "rev": 4,
+ "commit": "06368a8317f0f7980796a8d30918b06ff99db64b",
  "live": true,
  "seed": 0,
  "files": {
@@ -206,7 +206,7 @@
   "settings.json": "c0aaf8e3a2794aae0a1bf3d15430787b806177186c423386c02c5bec37a72c68",
   "stamps.js": "54faf1956e11704068e35b3b1c2ea2a73aa2a7e09febddac5543c9789237565b",
   "stamps.json": "fc643ef4633792659cffd41b434bf2f620cadd62ad1380e0993bb177d5cfe492",
-  "style.css": "9bc9de24dc59b313ddf9a66c5bb88e8e63213aa69883c1742a9d79fdb7ce931f",
+  "style.css": "2407a6450a92a29f7dceb2d49da57a6e91ce76d1dfd423f9efbf31d0bd9b7399",
   "top.html": "c46c694dce318b9bb3eeadce716a85045cf409946f0aabd0feb4541df09e497f"
  }
 }
